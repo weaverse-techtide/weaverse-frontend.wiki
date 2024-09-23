@@ -10,3 +10,7 @@ Universe는 플랫폼이 제공하는 다양한 학습 기회와 Resources를 �
 두 단어를 새롭게 조합하면 여러분이 강좌에서 배운 ICT 내용을 통해 프로젝트에서 새로운 것을 만들어낼 수 있기를 바랍니다. 
 
 # Frontend 기술 스택
+
+## fetch
+
+## JavaScript
